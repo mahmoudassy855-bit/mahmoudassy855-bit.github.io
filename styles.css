@@ -627,13 +627,13 @@ img.brand-mark {
 .art-mino   { --a1: #f8eeda; --a2: #e2c9a2; --ink-a: #7c5a1f; }
 .art-shop   { --a1: #e7eefd; --a2: #c6d6f7; --ink-a: #1c3d90; }
 .art-ai     { --a1: #ece9fc; --a2: #d2cbf2; --ink-a: #443995; }
-.art-rawda  { --a1: #e3f1ed; --a2: #c1dad3; --ink-a: #1a5a4f; }
+.art-rawnaq { --a1: #f7ece8; --a2: #e6c6bd; --ink-a: #8a3348; }
 
 [data-theme="dark"] .art-honida { --a1: #4a2a1a; --a2: #2c1a12; --ink-a: #f3cbb2; }
 [data-theme="dark"] .art-mino   { --a1: #4a3718; --a2: #2b2010; --ink-a: #efd4a4; }
 [data-theme="dark"] .art-shop   { --a1: #1b2a4d; --a2: #111a2e; --ink-a: #c2d3f8; }
 [data-theme="dark"] .art-ai     { --a1: #2b2551; --a2: #191631; --ink-a: #d2c9f6; }
-[data-theme="dark"] .art-rawda  { --a1: #163b35; --a2: #0e2521; --ink-a: #bfe0d8; }
+[data-theme="dark"] .art-rawnaq { --a1: #3a1f27; --a2: #22141a; --ink-a: #f0c9d1; }
 
 [data-theme="dark"] .art-icon {
   background: rgba(255, 255, 255, .1);
